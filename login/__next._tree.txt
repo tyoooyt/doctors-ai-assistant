@@ -1,0 +1,4 @@
+:HL["/doctors-ai-assistant/_next/static/chunks/1a5sj00u5k21r.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"login","h":96,"c":"$Q2"}]]
+0:{"b":"7BKNwqeCWJt_NNxS7m_0T","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
