@@ -1,4 +1,4 @@
-:HL["/doctors-ai-assistant/_next/static/chunks/3995-utsjblbc.css","style"]
+:HL["/doctors-ai-assistant/_next/static/chunks/0l3r5t_ajj6ml.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"login","h":96,"c":"$Q2"}]]
-0:{"b":"UjpW5RUXU8OA9QCz6VUFp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"m_yT5eNulVntdzuM41ZJ2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
