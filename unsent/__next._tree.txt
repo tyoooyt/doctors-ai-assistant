@@ -1,5 +1,6 @@
-:HL["/doctors-ai-assistant/_next/static/chunks/225ekp_dg5uox.css","style"]
+:HL["/doctors-ai-assistant/_next/static/chunks/3i79__8hxfg_a.css","style"]
+:HL["/doctors-ai-assistant/_next/static/chunks/1oj0kit5om9d6.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":"unsent","h":96,"c":"$Q3"}]]
-1:[["children",{"s":"(app)","h":96,"c":"$Q2"}]]
-0:{"b":"VWJYtXHpgSpBpi1zWakR0","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+2:[["children",{"s":"unsent","h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(app)","h":32,"c":"$Q2"}]]
+0:{"b":"xSP75MLCJ8Xx6RnPR3l4v","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
